@@ -18,19 +18,18 @@ const skillGroups = [
     ],
   },
   {
-    title: "QA Engineering",
+    title: "Data Analytics",
     skills: [
-      "Manual Testing Basics",
-      "Test Case Writing",
-      "Functional Testing",
-      "Regression Testing",
-      "Bug Reporting",
-      "API Testing with Postman",
+      "Microsoft Excel",
+      "SQL",
+      "Data Analysis Fundamentals",
+      "Spreadsheet Analysis",
+      "Data Interpretation",
     ],
   },
   {
     title: "Programming and Tools",
-    skills: ["Java", "SQL", "OOP", "Git", "GitHub", "VS Code", "Postman", "Microsoft Excel", "Figma"],
+    skills: ["Java", "OOP", "Git", "GitHub", "VS Code", "Postman", "Figma"],
   },
 ];
 
@@ -140,20 +139,19 @@ function App() {
           <div className="hero-content">
             <p className="eyebrow">
               <span className="status-dot"></span>
-              FULL-STACK DEVELOPMENT & QA ENGINEERING
+              FULL-STACK DEVELOPMENT & DATA ANALYTICS
             </p>
 
             <h1>
               Hi, I'm <span>Shalini Pedduri.</span>
             </h1>
 
-            <h2>I enjoy building and improving web applications.</h2>
+            <h2>I enjoy building web applications and understanding data.</h2>
 
             <p className="hero-description">
-              I'm an Information Technology graduate interested in full-stack
-              development and software testing. I enjoy learning how
-              applications work, building useful features, and checking that
-              they behave as expected.
+              I am an Information Technology graduate interested in full-stack
+              development and data analytics. I enjoy building useful applications
+              and working with Excel and SQL to explore data and understand patterns.
             </p>
 
             <div className="hero-actions">
@@ -188,18 +186,18 @@ function App() {
           <div className="hero-card">
             <p className="hero-card-label">A LITTLE ABOUT MY WORK</p>
 
-            <h3>Building. Testing. Improving.</h3>
+            <h3>Building. Analyzing. Improving.</h3>
 
             <p>
               I enjoy creating web applications, connecting frontend interfaces
-              with backend services, and making sure features work as expected.
+              with backend services, and exploring data to gain meaningful insights.
             </p>
 
             <div className="hero-skills">
               <span>React</span>
               <span>Node.js</span>
               <span>Java</span>
-              <span>Software Testing</span>
+              <span>Data Analytics</span>
             </div>
 
             <a href="#about" className="hero-card-link">
@@ -223,10 +221,9 @@ function App() {
             </p>
 
             <p>
-              I'm also interested in software testing, finding issues, and
-              making applications more reliable. I'm looking forward to starting
-              my career, applying my skills to real-world problems, and learning
-              from an experienced team.
+              Alongside development, I am interested in analyzing data, identifying
+              patterns, and presenting findings clearly. I am building my skills
+              in Excel and SQL to work with data and support informed decisions.
             </p>
           </div>
         </section>
@@ -266,8 +263,7 @@ function App() {
             <p className="eyebrow">MY TOOLKIT</p>
             <h2>Skills and Technologies</h2>
             <p>
-              Skills related to web development, programming, and software
-              testing.
+              Skills related to web development, programming, and data analytics.
             </p>
           </div>
 
@@ -387,9 +383,9 @@ function App() {
           <h2>Let's talk about opportunities.</h2>
 
           <p>
-            I'm interested in entry-level opportunities in full-stack
-            development and QA engineering where I can contribute, learn, and
-            grow as part of a team.
+            I am interested in entry-level opportunities in full-stack development
+            and data analytics where I can contribute, learn, and grow as part
+            of a team.
           </p>
 
           {/* Replace with your professional email address. */}
