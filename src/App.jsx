@@ -267,7 +267,7 @@ function App() {
             <h2>Skills and Technologies</h2>
             <p>
               Skills related to web development, programming, and software
-              testing. Keep this list aligned with what you can explain.
+              testing.
             </p>
           </div>
 
