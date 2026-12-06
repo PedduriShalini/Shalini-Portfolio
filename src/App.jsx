@@ -30,7 +30,7 @@ const skillGroups = [
   },
   {
     title: "Programming and Tools",
-    skills: ["Java", "SQL", "OOP", "Git", "GitHub", "VS Code", "Postman", "Microsoft Excel", "Figma (Basic)"],
+    skills: ["Java", "SQL", "OOP", "Git", "GitHub", "VS Code", "Postman", "Microsoft Excel", "Figma"],
   },
 ];
 
